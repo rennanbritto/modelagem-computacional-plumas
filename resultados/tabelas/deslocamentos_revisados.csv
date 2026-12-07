@@ -1,0 +1,42 @@
+anterior,id,status_par,dt_min,iou_par,dx_bruto_px,dy_bruto_px,dx_px,dy_px,dist_px,vel_px_min,dx_px_min,delta_area_px2,delta_largura_px,delta_altura_px,delta_orientacao_deg
+j1499543863,j1499543983,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499543983,j1499544103,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544103,j1499544223,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544223,j1499544343,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544343,j1499544463,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544463,j1499544583,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544583,j1499544703,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544703,j1499544823,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544823,j1499544943,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499544943,j1499545063,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545063,j1499545123,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545123,j1499545243,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545243,j1499545363,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545363,j1499545483,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545483,j1499545603,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545603,j1499545723,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545723,j1499545843,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545843,j1499545963,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499545963,j1499546083,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499546083,j1499546203,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499546203,j1499546323,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499546323,j1499546443,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499546443,j1499546563,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499546563,j1499546683,associado,2.0,0.765866,290.056681,141.777884,290.056681,141.777884,322.85267,161.426335,145.028341,16447.0,126.0,3.0,-2.087962
+j1499546683,j1499546803,associado,2.0,0.701318,126.809034,37.79207,126.809034,37.79207,132.320715,66.160358,63.404517,7866.0,44.0,8.0,-2.078172
+j1499546803,j1499546923,associado,2.0,0.714597,168.172675,51.556605,168.172675,51.556605,175.898073,87.949037,84.086338,19829.0,88.0,-2.0,-2.111463
+j1499546923,j1499547043,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547043,j1499547163,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547163,j1499547283,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547283,j1499547403,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547403,j1499547463,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547463,j1499547583,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547583,j1499547703,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547703,j1499547823,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547823,j1499547943,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499547943,j1499548063,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499548063,j1499548183,lacuna/ausencia/alinhamento invalido,,,,,,,,,,,,,
+j1499548183,j1499548303,associado,2.0,0.517936,233.085413,-15.512806,233.085413,-15.512806,233.601064,116.800532,116.542706,106654.0,232.0,-5.0,-3.345356
+j1499548303,j1499548423,associado,2.0,0.726144,42.228583,10.921658,42.228583,10.921658,43.618068,21.809034,21.114291,72622.0,-16.0,32.0,0.05282
+j1499548423,j1499548543,associado,2.0,0.815055,44.094202,-18.531526,44.094202,-18.531526,47.830076,23.915038,22.047101,36193.0,28.0,7.0,-0.798137
+j1499548543,j1499548663,associado,2.0,0.71082,211.615434,17.58257,211.615434,17.58257,212.344623,106.172311,105.807717,-24949.0,-1623.0,-207.0,80.045717

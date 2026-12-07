@@ -1,0 +1,16 @@
+modelo,dominio,parte,positivas,negativas,total
+A,florestal,train,819,180,999
+A,florestal,val,164,36,200
+A,florestal,test,164,36,200
+B,industrial,train,305,125,430
+B,industrial,val,93,37,130
+B,industrial,test,189,71,260
+C,florestal,train,492,180,672
+C,florestal,val,164,36,200
+C,florestal,test,164,36,200
+C,industrial,train,305,124,429
+C,industrial,val,93,37,130
+C,industrial,test,189,71,260
+C,smoke,train,1797,4,1801
+C,smoke,val,598,0,598
+C,smoke,test,598,0,598

@@ -1,0 +1,12 @@
+frames  com_caixa           ms
+modelo     grupo                                      
+A          avaliacao        34          2   546.546913
+           diagnostico       8          1  1718.076592
+B          avaliacao        34          0   619.354199
+           diagnostico       8          0   585.989332
+C          avaliacao        34          6   585.346718
+           diagnostico       8          1   588.436781
+C_1280_015 diagnostico       8          8   191.452169
+C_1280_040 diagnostico       8          2  1171.265281
+C_PLUS     avaliacao        34         34   426.884980
+           diagnostico       8          8   421.758934
