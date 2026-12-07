@@ -1,0 +1,26 @@
+{
+  "id": "j1499544943",
+  "modelo": "A",
+  "caixas": [],
+  "scores": [],
+  "n_caixas": 0,
+  "ms": 488.2378490000292,
+  "frame_sha": "90291e327b43ec0f90e2a11facf96c9abbf46b6d054b11d3bda539bb03a83a59",
+  "mask_sha": "d609b6f11807d52bfe93be88b07ab58126969830e91fbbbfdd46a7bb7c6eca58",
+  "peso_sha": "ffd79877852e10e97add2495480b77e8e69d614475886a9bd4d22323ac72c9f0",
+  "sam_sha": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+  "cfg": {
+    "sz": 640,
+    "conf": 0.5
+  },
+  "origem_cache": "projeto_pluma_v1/projeto_final/v1/hpwren/95b8c36d8153e75d/predicoes/4af1f9c8adefda35",
+  "versoes_origem": {
+    "ultralytics": "8.3.200",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "xarray": "2025.12.0",
+    "netCDF4": "1.7.5.1.post1",
+    "ipywidgets": "7.7.1"
+  }
+}
