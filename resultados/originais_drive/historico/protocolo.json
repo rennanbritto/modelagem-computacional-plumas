@@ -1,0 +1,22 @@
+{
+  "configs": {
+    "A": {
+      "modo": "full",
+      "sz": 640,
+      "conf": 0.5
+    },
+    "B": {
+      "modo": "full",
+      "sz": 640,
+      "conf": 0.4
+    },
+    "C": {
+      "modo": "full",
+      "sz": 960,
+      "conf": 0.4
+    }
+  },
+  "melhor": "B",
+  "criterio": "F1 industrial val IoU .5",
+  "id": "2eb3a26300189a64"
+}

@@ -1,0 +1,11 @@
+secao_roteiro,requisito,estado
+1–2,objetivo e perguntas,definidos; resultados condicionados aos dados
+3.1,captura própria,NÃO atendida; aprovação da professora necessária
+3.2,metadados,parcial: horário por JPEG quando disponível; geolocalização aproximada
+4,divisão treino/val/test,histórico preservado; independência limitada por origem/proxy
+5,super-resolução,experimento histórico recuperado; inspeção humana de artefatos
+6,YOLO,treinado anteriormente; pesos não modificados
+7,SAM/revisão/geometria,9 máscaras positivas aprovadas; 23 ausências confirmadas; demais lacunas; sem IoU/Dice independente novo
+8,deslocamento aparente,7 pares associados; sem trajetória física
+9,ERA5,6 registros na grade; associação somente com UTC confiável
+10,reprodutibilidade,"configurações, hashes, caches, tabelas; execução Colab ainda requer validação"
