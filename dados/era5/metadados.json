@@ -1,0 +1,45 @@
+{
+  "arquivo": "4a04829affa1fea17e693a59f2b8fcbc.nc",
+  "sha256": "65be8562af040728be5f99cfe603af56ef35d2fc4185c165bf2bd40f52f1e769",
+  "dimensoes": {
+    "valid_time": 6,
+    "latitude": 5,
+    "longitude": 5
+  },
+  "variaveis": {
+    "u10": {
+      "units": "b'm s**-1'",
+      "long_name": "b'10 metre U wind component'"
+    },
+    "v10": {
+      "units": "b'm s**-1'",
+      "long_name": "b'10 metre V wind component'"
+    },
+    "t2m": {
+      "units": "b'K'",
+      "long_name": "b'2 metre temperature'"
+    }
+  },
+  "latitude": [
+    35.0,
+    34.75,
+    34.5,
+    34.25,
+    34.0
+  ],
+  "longitude": [
+    -120.5,
+    -120.25,
+    -120.0,
+    -119.75,
+    -119.5
+  ],
+  "tempos_utc": [
+    "2017-07-08 18:00:00+00:00",
+    "2017-07-08 19:00:00+00:00",
+    "2017-07-08 20:00:00+00:00",
+    "2017-07-08 21:00:00+00:00",
+    "2017-07-08 22:00:00+00:00",
+    "2017-07-08 23:00:00+00:00"
+  ]
+}

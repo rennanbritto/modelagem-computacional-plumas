@@ -1,0 +1,8 @@
+# Registro das modificações
+Fonte: `Projeto_Pluma_Final_V2_Revisao_Lote (2).ipynb`; SHA-256 `1684f718c785e19ab83ef8bc0a2ba0dfebf3fb6dd414c812195a3b6963e366b6`. Arquivo completo preservado fora do pacote público, com todas as saídas.
+
+- Notebook de publicação: abertura reescrita para revisão em lote, inclusão de discussão auditada, fundamentação, referências e célula de exportação desativada por padrão. Código científico original preservado; nenhuma métrica recalculada por GPU, nenhum peso alterado. Retiradas apenas as quatro imagens BBC da saída da seção 13 e referências a figuras BBC sem anexos nas últimas duas células, para evitar redistribuição sem autorização. Removidos metadados de apresentação específicos do Colab não necessários ao GitHub. Os painéis IJmond permanecem com fonte/licença indicada.
+- Notebooks históricos A/B/C incluídos como registros de código e resultados textuais, sem imagens e saídas interativas de direitos/proveniência incertos. Não execute para treinar de novo. As saídas visuais originais permanecem nos arquivos de trabalho.
+- Tabelas estáticas extraídas, gráficos PNG reais, um painel SR com atribuição adicionada, NetCDF original. Não foram produzidos CSVs de geometria inexistentes no arquivo estático: obter pelo exportador.
+- Documentação de fontes, parâmetros, auditoria, matriz, apresentação e reprodução. Exportação não executada no Drive real; testada localmente com fixture mínima. Não foi feita publicação efetiva no GitHub.
+- Não foi escolhida licença global do código/pesos sem autorização do autor. Limitações e requisitos em aberto registrados na auditoria.

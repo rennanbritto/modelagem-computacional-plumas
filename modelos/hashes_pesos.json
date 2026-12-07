@@ -1,0 +1,30 @@
+[
+  {
+    "modelo": "A",
+    "caminho": "modelos/4f1b0390c472/weights/best.pt",
+    "sha256": "ffd79877852e10e97add2495480b77e8e69d614475886a9bd4d22323ac72c9f0",
+    "sha256_run": "ffd79877852e10e97add2495480b77e8e69d614475886a9bd4d22323ac72c9f0",
+    "coincide": true
+  },
+  {
+    "modelo": "B",
+    "caminho": "industrial_v1/modelos/67334f1dafbf4da8/weights/best.pt",
+    "sha256": "db68827f8852cf663fbadb4495dab675917d11aaf58e74169f00196c68e5f8d7",
+    "sha256_run": "db68827f8852cf663fbadb4495dab675917d11aaf58e74169f00196c68e5f8d7",
+    "coincide": true
+  },
+  {
+    "modelo": "C",
+    "caminho": "modelo_C_misto_v2/modelos/e42556037be1e3aa/weights/best.pt",
+    "sha256": "ad9f6c6db1018f8153f40d2a7608f331b7715ee2bc4f6836b82679cf7f5ec10d",
+    "sha256_run": "ad9f6c6db1018f8153f40d2a7608f331b7715ee2bc4f6836b82679cf7f5ec10d",
+    "coincide": true
+  },
+  {
+    "modelo": "SAM",
+    "caminho": "modelos/mobile_sam.pt",
+    "sha256": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+    "sha256_run": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+    "coincide": true
+  }
+]
