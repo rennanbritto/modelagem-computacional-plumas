@@ -1,0 +1,84 @@
+{
+  "hpwren": {
+    "fonte": "HPWREN / FIgLib / UC San Diego",
+    "credito": "https://www.hpwren.ucsd.edu/",
+    "url": "https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20170708_Whittier_syp-n-mobo-c/",
+    "local": "Lake Cachuma, Santa Barbara, California, Estados Unidos",
+    "evento": "2017-07-08",
+    "fuso": "America/Los_Angeles",
+    "lat": 34.55096,
+    "lon": -119.9494,
+    "precisao_local": "aproximada, erro em metros desconhecido",
+    "lat_camera": 34.527,
+    "lon_camera": -119.979,
+    "camera": "syp-n-mobo-c, FOV fixo, cor, norte nominal",
+    "azimute_nominal": 0.0,
+    "camera_nivelada": null,
+    "espelhamento_confirmado": false,
+    "inicio_local_informado": "2017-07-08 12:57:43",
+    "intervalo_nominal_s": 60,
+    "inicio_incendio_relato": "2017-07-08 13:43:00",
+    "status": "Local e coordenadas do incêndio corroborados pelo CAL FIRE (precisão desconhecida); posição da câmera aproximada fornecida; início e intervalo da sequência confirmados pelo catálogo FIgLib; azimute norte nominal, não calibrado",
+    "fontes": [
+      "https://www.hpwren.ucsd.edu/FIgLib/",
+      "https://www.hpwren.ucsd.edu/cc.html",
+      "https://www.hpwren.ucsd.edu/caminst.html",
+      "https://www.fire.ca.gov/incidents/2017/7/8/whittier-fire"
+    ]
+  },
+  "bbc": {
+    "fonte": "BBC News",
+    "url": "https://www.bbc.com/news/av/uk-england-essex-68676118",
+    "local": "Shire Hill Industrial Estate, Saffron Walden, Reino Unido",
+    "evento": "2024-03-26",
+    "fuso": "Europe/London",
+    "lat": 52.0194,
+    "lon": 0.2545,
+    "inicio_incendio_informado": "14:38",
+    "hora_captura": null,
+    "azimute": null,
+    "camera": "drone / edição jornalística",
+    "precisao_local": "aproximada",
+    "status": "metadados históricos informados; horário de captura desconhecido"
+  },
+  "versoes": {
+    "ultralytics": "8.3.200",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "xarray": "2025.12.0",
+    "netCDF4": "1.7.5.1.post1",
+    "ipywidgets": "7.7.1"
+  },
+  "seed": 42,
+  "pesos": {
+    "A": "projeto_pluma_v1/modelos/4f1b0390c472/weights/best.pt",
+    "B": "projeto_pluma_v1/industrial_v1/modelos/67334f1dafbf4da8/weights/best.pt",
+    "C": "projeto_pluma_v1/modelo_C_misto_v2/modelos/e42556037be1e3aa/weights/best.pt"
+  },
+  "configs": {
+    "A": {
+      "sz": 640,
+      "conf": 0.5
+    },
+    "B": {
+      "sz": 640,
+      "conf": 0.4
+    },
+    "C": {
+      "sz": 960,
+      "conf": 0.4
+    }
+  },
+  "cfg_plus": {
+    "sz": 1280,
+    "conf": 0.15,
+    "tile": 1024,
+    "tile_sz": 960,
+    "overlap": 0.25,
+    "nms": 0.45,
+    "max_det": 30
+  },
+  "modelo": "C_PLUS",
+  "captura_propria": false
+}

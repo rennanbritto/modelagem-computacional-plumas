@@ -1,0 +1,3 @@
+grupo,total,presentes,ausentes,incertos,pendentes,caixas_avaliadas,caixas_corretas,caixas_parciais,caixas_incorretas,taxa_caixas_corretas,mascaras_avaliadas,mascaras_aceitas,mascaras_parciais,mascaras_rejeitadas,taxa_mascaras_aceitas,positivos_com_mascara_aceita,positivos_revisados_com_predicao,mascaras_assistidas_aprovadas
+avaliacao,34,15,19,0,0,34,7,8,19,0.20588235294117646,34,7,8,19,0.20588235294117646,7,15,0
+diagnostico,8,4,4,0,0,8,2,1,5,0.25,8,2,1,5,0.25,2,4,0

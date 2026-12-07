@@ -1,0 +1,36 @@
+{
+  "config": {
+    "model": "yolo11n.pt",
+    "epochs": 30,
+    "imgsz": 640,
+    "batch": 8,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 2,
+    "patience": 10,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "hsv_h": 0.015,
+    "hsv_s": 0.25,
+    "hsv_v": 0.25,
+    "translate": 0.05,
+    "scale": 0.2,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "degrees": 0.0,
+    "perspective": 0.0,
+    "shear": 0.0
+  },
+  "sha256": "ffd79877852e10e97add2495480b77e8e69d614475886a9bd4d22323ac72c9f0",
+  "versoes": {
+    "ultralytics": "8.3.200",
+    "datasets": "4.0.0",
+    "spandrel": "0.4.1",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "opencv-contrib-python": "4.14.0.94"
+  }
+}
