@@ -1,0 +1,31 @@
+{
+  "id": "j1499545063",
+  "modelo": "C_PLUS",
+  "caixas": [
+    [
+      0.50738525390625,
+      29.816164016723633,
+      310.2591247558594,
+      831.9813232421875
+    ]
+  ],
+  "scores": [
+    0.19918593764305115
+  ],
+  "n_caixas": 1,
+  "ms": 400.1805510000054,
+  "frame_sha": "7fbf52fde853f1e34ff3e5e648a820b8e115fb44b85ac3bc20bfd5371b45a143",
+  "mask_sha": "fe47c45b93b5ded37ef8c0e1e74037aea4ead779d2e0be13365585b2fe64054a",
+  "peso_sha": "ad9f6c6db1018f8153f40d2a7608f331b7715ee2bc4f6836b82679cf7f5ec10d",
+  "sam_sha": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+  "cfg": {
+    "sz": 1280,
+    "conf": 0.15,
+    "tile": 1024,
+    "tile_sz": 960,
+    "overlap": 0.25,
+    "nms": 0.45,
+    "max_det": 30
+  },
+  "origem_cache": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "j1499547283",
+  "modelo": "C_1280_015",
+  "caixas": [
+    [
+      0.43513184785842896,
+      31.062599182128906,
+      317.482421875,
+      818.6116333007812
+    ]
+  ],
+  "scores": [
+    0.22150918841362
+  ],
+  "n_caixas": 1,
+  "ms": 139.96084000001474,
+  "frame_sha": "72cbca3f48d47a6e3b6c2dfc43ae562785de1b4f8ec4d99d9b20aad9b09cf90d",
+  "mask_sha": "75723c4151524843c6c5501ded6ee86e8e8a020a326f82583a8fc4824c3ddd72",
+  "peso_sha": "ad9f6c6db1018f8153f40d2a7608f331b7715ee2bc4f6836b82679cf7f5ec10d",
+  "sam_sha": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+  "cfg": {
+    "sz": 1280,
+    "conf": 0.15
+  },
+  "origem_cache": null
+}
