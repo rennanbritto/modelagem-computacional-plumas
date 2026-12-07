@@ -1,0 +1,16 @@
+# Versões efetivamente observadas na execução final (Colab GPU).
+ultralytics==8.3.200
+numpy==2.4.6
+pandas==2.2.3
+xarray==2025.12.0
+netCDF4==1.7.5.1.post1
+ipywidgets==7.7.1
+# Torch observado: 2.14.1+cu130; mantenha o torch/CUDA compatível do Colab.
+# Dependências importadas sem versão registrada na execução; verificar com pip freeze.
+matplotlib
+opencv-python
+Pillow
+requests
+h5py
+ipython
+# Para leitura alternativa GRIB, se necessário: cfgrib, eccodes.

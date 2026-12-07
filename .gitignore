@@ -1,0 +1,34 @@
+# Dados/pesos pesados ou de licença não verificada
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar.gz
+*.part
+*.part.*
+*.mp4
+!resultados/videos/timelapse_anotado_amostra.mp4
+**/dados_brutos/
+**/datasets/
+**/whittier_jpeg_originais/
+**/bbc_midias/
+**/cache/
+**/runs/
+**/overlays/
+**/galeria_lote/
+**/mascaras/
+**/assistidas/
+# Credenciais e arquivos temporários
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+kaggle.json
+.cdsapirc
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
